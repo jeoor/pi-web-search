@@ -1,0 +1,8 @@
+{
+  "name": "web-search",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@tavily/core": "^0.7.3"
+  }
+}
